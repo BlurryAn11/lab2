@@ -1,0 +1,47 @@
+/* Banner superior con título o nombre del sitio */
+.banner {
+    background-color: lightblue; /* Fondo celeste para destacar el encabezado */
+    text-align: center;          /* Centra el texto dentro del banner */
+    padding: 20px;               /* Espacio interior (arriba, abajo y los lados) */
+    font-weight: bold;           /* Texto en negrita */
+}
+
+/* Menú principal: quita espacios y viñetas */
+.menu {
+    margin: 0;                 /* Quita el espacio exterior del menú */
+    padding: 0;                /* Quita el espacio interno */
+    list-style-type: none;     /* Elimina los puntos (viñetas) de la lista */
+}
+
+/* Enlaces del menú: estilo de los botones */
+.menu a {
+    width: 100px;                   /* Ancho base de cada botón */
+    text-decoration: none;          /* Quita el subrayado de los enlaces */
+    text-align: center;             /* Centra el texto en el botón */
+    color: #ff0000;                 /* Color del texto rojo */
+    background-color: #f7f8e8;      /* Fondo claro (beige suave) */
+    padding: 15px 130px;            /* Espaciado interno: 15px arriba/abajo, 130px a los lados (hace los botones grandes) */
+    border-right: 1px solid blue;   /* Línea azul entre cada botón */
+    display: block;                 /* Hace que todo el área del botón sea clicable */
+    overflow: hidden;               /* Evita que el contenido sobresalga si se agranda */
+}
+
+/* Cada elemento <li> del menú: forma la estructura horizontal */
+.menu li {
+    flex: 1;                /* Hace que cada botón pueda ocupar el mismo ancho (si usas display: flex) */
+    display: inline-block;  /* Coloca los botones uno al lado del otro */
+}
+
+/* Efecto cuando el mouse pasa sobre un botón */
+.menu a:hover {
+    background-color: #336699; /* Cambia el fondo a azul oscuro */
+}
+
+/* Sección de contenido que cambia al hacer clic (div “cambio”) */
+.cambio {
+    background-color: #e6eef7;      /* Fondo azul muy claro */
+    text-align: center;             /* Centra el texto */
+    padding: 50px;                  /* Espacio interno amplio */
+    min-height: 200px;              /* Altura mínima para que no se vea muy chico */
+    font-family: Arial, sans-serif; /* Fuente limpia y moderna */
+}

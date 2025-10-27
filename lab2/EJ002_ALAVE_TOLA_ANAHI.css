@@ -1,0 +1,28 @@
+/* Estilos generales para el menú horizontal */
+#menuhorizontal {
+    margin: 0;               /* Quita el margen exterior (espacio fuera del menú) */
+    padding: 0;              /* Quita el espacio interno de la lista */
+    list-style-type: none;   /* Elimina los puntos o viñetas que aparecen por defecto en las listas */
+}
+
+/* Estilos para los enlaces del menú */
+#menuhorizontal a {
+    width: 100px;                 /* Define el ancho de cada botón del menú */
+    text-decoration: none;        /* Quita el subrayado de los enlaces */
+    text-align: center;           /* Centra el texto dentro del botón */
+    color: #ff0000;               /* Color del texto: rojo */
+    background-color: #f7f8e8;    /* Color de fondo claro para los botones */
+    padding: 3px 5px;             /* Espacio interno arriba/abajo (3px) y a los lados (5px) */
+    border-right: 1px solid blue; /* Línea vertical azul que separa cada botón */
+    display: block;               /* Hace que todo el botón sea clicable (ocupa todo el ancho asignado) */
+}
+
+/* Cada elemento de la lista (cada botón del menú) */
+#menuhorizontal li {
+    float: left;  /* Coloca los botones uno al lado del otro (horizontalmente) */
+}
+
+/* Efecto al pasar el mouse sobre los botones */
+#menuhorizontal a:hover {
+    background-color: #336699; /* Cambia el fondo a azul cuando el cursor pasa encima */
+}

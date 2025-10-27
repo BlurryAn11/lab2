@@ -1,0 +1,33 @@
+/* Estilo general para todo el menú */
+#menu {
+    font-family: Arial; /* Usa la fuente Arial para todo el texto del menú */
+}
+
+/* Elimina márgenes y rellenos en los párrafos dentro del menú */
+#menu p {
+    margin: 0px;   /* Quita el espacio externo del párrafo */
+    padding: 0px;  /* Quita el espacio interno del párrafo */
+}
+
+/* Estilos para los enlaces dentro del menú */
+#menu a {
+    display: block;               /* Hace que el enlace sea como una caja (ocupa todo el ancho) */
+    padding: 3px;                 /* Agrega un poco de espacio interno alrededor del texto */
+    width: 160px;                 /* Fija el ancho del enlace a 160 píxeles */
+    background-color: #f7f8e8;    /* Da un color de fondo claro (beige) */
+    border-bottom: 1px solid #eeeeee; /* Pone una línea gris debajo de cada enlace */
+    text-align: center;           /* Centra el texto dentro del enlace */
+}
+
+/* Estilos para los enlaces normales y los ya visitados */
+#menu a:link, 
+#menu a:visited {
+    color: #ff0000;          /* El texto del enlace será rojo */
+    text-decoration: none;   /* Quita el subrayado de los enlaces */
+}
+
+/* Estilos cuando el mouse pasa por encima del enlace */
+#menu a:hover {
+    background-color: #336699; /* Cambia el fondo a azul oscuro al pasar el mouse */
+    color: #ffffff;            /* Cambia el texto a color blanco */
+}
